@@ -103,7 +103,6 @@ With the virtual environment active:
 
 - Keys come from `.env` instead of `getpass` prompts.
 - The improve loop stops after `MAX_IMPROVEMENTS` (3). The notebook had no cap of its own.
-- `LLM_MAX_TOKENS` is 800, not 300, because 300 cut the output off mid-sentence.
 - Unused packages (wikipedia, google-search-results, langchain-experimental,
   langchain-community) are dropped.
 - The quality score is still random, as in the notebook, so it does not judge the text.
